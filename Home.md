@@ -1,28 +1,28 @@
-Ypiretis, Inc.
+# Ypiretis, Inc.
 
 
-Dad; tech, mgmt, writing
+## Dad; tech, mgmt, writing
 
-Non; art, tech
+## Non; art, tech
 
-Jos; writing, tech
+## Jos; writing, tech
 
-Jam; all
+## Jam; all
 
-Cam; art, writing/story, all
+## Cam; art, writing/story, all
 
-Liz; all
+## Liz; all
 
-Mom
+## Mom
 
 ---
 
-Audience
+## [Audience](Audience)
 
-Story
+## [Story](Story)
 
-Art
+### [Art](Art)
 
-Specs
+### [Specs](Specs)
 
 
